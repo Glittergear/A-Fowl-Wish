@@ -48,7 +48,10 @@ LANGUAGE ~French (by Deratiseur : IA)~
          ~french~
          ~FowlWish/Languages/french/JournalEntries.tra~
          ~FowlWish/Languages/french/setup.tra~
-
+LANGUAGE ~Polish (by my_summertime, SoM Membress, part of CoB Clan)~
+         ~polish~
+         ~FowlWish/Languages/polish/JournalEntries.tra~
+         ~FowlWish/Languages/polish/setup.tra~
 
 BEGIN @1 /* FowlWish Installation */
 DESIGNATED 0
